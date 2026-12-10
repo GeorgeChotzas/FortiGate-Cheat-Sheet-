@@ -19,17 +19,6 @@ config ips sensor
                 set severity low
                 set log-packet enable
             next
-            edit 3
-                set location client
-                set severity medium high critical
-                set log-packet enable
-                set action block
-            next
-            edit 4
-                set location client
-                set severity low
-                set log-packet enable
-            next
         end
     next
 end
