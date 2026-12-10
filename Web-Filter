@@ -168,5 +168,3 @@ config webfilter profile
         set extended-log enable
     next
 end
-
-Liosia_FG01(Primary) (Flow) #
